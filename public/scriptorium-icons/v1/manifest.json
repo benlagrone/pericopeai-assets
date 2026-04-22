@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "family": "scriptorium-icons",
+  "baseUrl": "https://assets.pericopeai.com/scriptorium-icons/v1/",
+  "sprite": "sprite.svg",
+  "style": {
+    "viewBox": "0 0 32 32",
+    "recommendedSizePx": [
+      18,
+      22
+    ],
+    "accessibility": "Decorative SVGs should use aria-hidden=\"true\"; keep visible text labels."
+  },
+  "icons": {
+    "daily-opening": "daily-opening.svg",
+    "pericope-discuss": "pericope-discuss.svg",
+    "read-full": "read-full.svg",
+    "study": "study.svg",
+    "listen": "listen.svg",
+    "stop": "stop.svg"
+  }
+}

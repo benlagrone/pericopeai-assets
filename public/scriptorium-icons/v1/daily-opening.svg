@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Daily opening illuminated initial">
+  <rect x="5" y="3.5" width="22" height="25" rx="3" fill="#15110a" stroke="#d7b45a" stroke-width="1.4"/>
+  <path d="M9 7.5h14M9 24.5h14" stroke="#8b6f35" stroke-width="1" stroke-linecap="round"/>
+  <path d="M11 9c1.2-2.4 3-3.6 5-3.6s3.8 1.2 5 3.6M16 5.2V3.8M12.5 6.1l-.9-1.2M19.5 6.1l.9-1.2" stroke="#bf6b45" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M12 10v12h3.8c3.4 0 5.8-2.4 5.8-6s-2.4-6-5.8-6H12z" fill="none" stroke="#f3d88b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
