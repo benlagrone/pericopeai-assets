@@ -3,6 +3,7 @@
 Shared static asset library for PericopeAI and True Vine OS frontends.
 
 The first asset family is `scriptorium-icons`: custom SVG icon+text button glyphs inspired by illuminated monastic manuscript initials. Assets are versioned by URL so clients can cache them aggressively.
+The second asset family is `scriptorium-initials`: reusable ornamental frames for illuminated scripture initials, with the letter itself still rendered as live text by the client.
 
 ## Public URL Contract
 
@@ -18,6 +19,8 @@ Versioned icon URLs:
 https://assets.pericopeai.com/scriptorium-icons/v1/manifest.json
 https://assets.pericopeai.com/scriptorium-icons/v1/sprite.svg
 https://assets.pericopeai.com/scriptorium-icons/v1/daily-opening.svg
+https://assets.pericopeai.com/scriptorium-initials/v1/manifest.json
+https://assets.pericopeai.com/scriptorium-initials/v1/frame-gold.svg
 ```
 
 ## Rules

@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "family": "scriptorium-initials",
+  "baseUrl": "https://assets.pericopeai.com/scriptorium-initials/v1/",
+  "frames": {
+    "gold": "frame-gold.svg"
+  },
+  "style": {
+    "recommendedUse": "Layer the frame behind a live-text decorative initial rather than baking the letter into the SVG.",
+    "recommendedSizesPx": [
+      40,
+      52,
+      64
+    ],
+    "accessibility": "Treat the SVG frame as decorative and keep the visible letter as real text."
+  }
+}
